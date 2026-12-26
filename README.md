@@ -8,4 +8,4 @@ Contentmachine controleert bij het openen op updates. In Instellingen → Mijn a
 
 ## 6.8.1
 
-De lokale beheerlogin werkt op alle installaties zonder apart beheerbestand. De beheeromgeving is lokaal en gedeeld binnen hetzelfde Windows-profiel. Persoonlijke accounts blijven hun eigen licenties en planningen gebruiken.
+Bugfixes
