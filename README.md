@@ -5,3 +5,7 @@ Dit is het distributiekanaal voor automatische Windows-updates en de ondertekend
 ## 6.8.0
 
 Contentmachine controleert bij het openen op updates. In Instellingen → Mijn account zie je de geldigheid van je licentie en kun je een nieuwe sleutel invoeren. Bij een verlopen of ingetrokken licentie stopt de lokale planner. Neem voor een nieuwe licentie contact op met de beheerder.
+
+## 6.8.1
+
+De lokale beheerlogin werkt op alle installaties zonder apart beheerbestand. De beheeromgeving is lokaal en gedeeld binnen hetzelfde Windows-profiel. Persoonlijke accounts blijven hun eigen licenties en planningen gebruiken.
